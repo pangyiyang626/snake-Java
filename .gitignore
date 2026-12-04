@@ -1,0 +1,18 @@
+# Java / javac
+out/
+out-test/
+*.class
+
+# IntelliJ IDEA / Eclipse
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Local high scores
+data/high_scores.properties
+
+# Temporary files
+captures/
+*.tmp
